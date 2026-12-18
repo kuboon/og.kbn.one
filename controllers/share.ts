@@ -96,7 +96,7 @@ export const shareAction = {
         <html lang="ja">
           <head>
         <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
         <meta name="robots" content="noindex">
         <title>${title}</title>
         ${metaPairs.map(([p, c]) =>
